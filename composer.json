@@ -1,0 +1,21 @@
+{
+  "version": "1.0",
+  "name": "test/test",
+  "description": "",
+  "config": {
+    "platform": {
+      "php": "8.4"
+    },
+    "vendor-dir": "qqqq/vendor"
+  },
+  "autoload": {
+    "psr-4": {
+      "": [
+        "a/c/c_s/c/",
+        "u/"
+      ],
+      "Classes\\": "a/c/c_s/c/",
+      "Classes\\Test\\": "a/c/c_s/c/test/"
+    }
+  }
+}
